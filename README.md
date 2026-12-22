@@ -28,8 +28,8 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mightovermeta&show_icons=true&hide_border=true&bg_color=040810&title_color=27d8ff&icon_color=27d8ff&text_color=e8f6ff&ring_color=27d8ff&border_radius=22" height="175" alt="GitHub stats">
-<img src="https://streak-stats.demolab.com?user=mightovermeta&background=040810&ring=27d8ff&fire=c4122f&currStreakLabel=27d8ff&currStreakNum=e8f6ff&sideLabels=e8f6ff&sideNums=e8f6ff&dates=8aa0bd&border=12263f&stroke=12263f&borderRadius=22" height="175" alt="GitHub streak">
+<img src="https://github-readme-stats.vercel.app/api?username=mightovermeta&show_icons=true&hide_border=true&bg_color=040810&title_color=27d8ff&icon_color=27d8ff&text_color=e8f6ff&ring_color=27d8ff&border_radius=22&card_width=495&hide_title=false&custom_title=SABI%20%2F%20GITHUB" height="195" alt="GitHub stats">
+<img src="https://streak-stats.demolab.com?user=mightovermeta&background=040810&ring=27d8ff&fire=c4122f&currStreakLabel=27d8ff&currStreakNum=e8f6ff&sideLabels=e8f6ff&sideNums=e8f6ff&dates=8aa0bd&hide_border=true&border_radius=22" height="195" alt="GitHub streak">
 
 </div>
 
