@@ -33,7 +33,7 @@
 <div align="center">
 
 <a href="https://umbyrx.xyz"><img src="btn-umbyrx.svg" alt="Umbyrx" height="52"></a>
-<a href="https://discord.gg/4C4bwFPKr2"><img src="btn-discord.svg" alt="Discord" height="52"></a>
+<a href="https://discord.com/users/1368303904281858138"><img src="btn-discord.svg" alt="Discord" height="52"></a>
 <a href="https://instagram.com/mightovermeta"><img src="btn-instagram.svg" alt="Instagram" height="52"></a>
 
 </div>
