@@ -28,12 +28,13 @@
 
 <img src="stats.svg" alt="GitHub stats" width="100%">
 
-<br>
+<img src="contact.svg" alt="Need a bot for your server?" width="100%">
 
 <div align="center">
 
-Running a Clash of Clans or Discord community and want tournament tooling or a custom bot?<br>
-Find me through [Umbyrx](https://umbyrx.xyz) or open an issue here.
+<a href="https://umbyrx.xyz"><img src="btn-umbyrx.svg" alt="Umbyrx" height="52"></a>
+<a href="https://discord.gg/4C4bwFPKr2"><img src="btn-discord.svg" alt="Discord" height="52"></a>
+<a href="https://instagram.com/mightovermeta"><img src="btn-instagram.svg" alt="Instagram" height="52"></a>
 
 </div>
 
