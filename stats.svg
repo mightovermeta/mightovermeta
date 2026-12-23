@@ -19,11 +19,11 @@
 <g class="bb" filter="url(#bl)"><circle class="b1" cx="200" cy="110" r="125" fill="#1d4ed8"/><circle class="b2" cx="780" cy="280" r="135" fill="#22b8f0"/><circle class="b3" cx="560" cy="40" r="105" fill="#3b3fa8"/><circle class="b4" cx="320" cy="350" r="115" fill="#a3122b"/></g>
 <g class="l"><rect x="16" y="14" width="968" height="344" rx="26" fill="url(#glass)"/><rect x="16.5" y="14.5" width="967" height="343" rx="26" fill="none" stroke="url(#rim)"/><path d="M42 15.5H958" stroke="#fff" stroke-opacity=".45"/></g>
 <rect class="l" x="46" y="38" width="12" height="12" rx="2" fill="#27d8ff"/><text class="m l" x="68" y="49" fill="#e8f6ff" font-size="17" font-weight="700">stats</text><text class="m l" x="126" y="49" fill="#8aa0bd" font-size="14">past year, public activity</text>
-<g class="l" style="animation-delay:0.3s"><rect x="42" y="68" width="214" height="92" rx="18" fill="#fff" fill-opacity=".05"/><rect x="42.5" y="68.5" width="213" height="91" rx="18" fill="none" stroke="#fff" stroke-opacity=".14"/><text class="h" x="64" y="122" font-size="40" fill="url(#num)">415</text><text class="m" x="64" y="145" font-size="11" letter-spacing="2" fill="#8aa0bd">CONTRIBUTIONS</text></g>
-<g class="l" style="animation-delay:0.45s"><rect x="276" y="68" width="214" height="92" rx="18" fill="#fff" fill-opacity=".05"/><rect x="276.5" y="68.5" width="213" height="91" rx="18" fill="none" stroke="#fff" stroke-opacity=".14"/><text class="h" x="298" y="122" font-size="40" fill="url(#num)">25</text><text class="m" x="298" y="145" font-size="11" letter-spacing="2" fill="#8aa0bd">COMMITS</text></g>
+<g class="l" style="animation-delay:0.3s"><rect x="42" y="68" width="214" height="92" rx="18" fill="#fff" fill-opacity=".05"/><rect x="42.5" y="68.5" width="213" height="91" rx="18" fill="none" stroke="#fff" stroke-opacity=".14"/><text class="h" x="64" y="122" font-size="40" fill="url(#num)">423</text><text class="m" x="64" y="145" font-size="11" letter-spacing="2" fill="#8aa0bd">CONTRIBUTIONS</text></g>
+<g class="l" style="animation-delay:0.45s"><rect x="276" y="68" width="214" height="92" rx="18" fill="#fff" fill-opacity=".05"/><rect x="276.5" y="68.5" width="213" height="91" rx="18" fill="none" stroke="#fff" stroke-opacity=".14"/><text class="h" x="298" y="122" font-size="40" fill="url(#num)">33</text><text class="m" x="298" y="145" font-size="11" letter-spacing="2" fill="#8aa0bd">COMMITS</text></g>
 <g class="l" style="animation-delay:0.6s"><rect x="510" y="68" width="214" height="92" rx="18" fill="#fff" fill-opacity=".05"/><rect x="510.5" y="68.5" width="213" height="91" rx="18" fill="none" stroke="#fff" stroke-opacity=".14"/><text class="h" x="532" y="122" font-size="40" fill="url(#num)">2</text><text class="m" x="532" y="145" font-size="11" letter-spacing="2" fill="#8aa0bd">CURRENT STREAK</text></g>
 <g class="l" style="animation-delay:0.75s"><rect x="744" y="68" width="214" height="92" rx="18" fill="#fff" fill-opacity=".05"/><rect x="744.5" y="68.5" width="213" height="91" rx="18" fill="none" stroke="#fff" stroke-opacity=".14"/><text class="h" x="766" y="122" font-size="40" fill="url(#num)">8</text><text class="m" x="766" y="145" font-size="11" letter-spacing="2" fill="#8aa0bd">LONGEST STREAK</text></g>
-<text class="m l" style="animation-delay:.9s" x="46" y="188" font-size="12" letter-spacing="2" fill="#8aa0bd">0 STARS  ·  0 PRS  ·  0 ISSUES  ·  2 REPOS</text>
+<text class="m l" style="animation-delay:.9s" x="46" y="188" font-size="12" letter-spacing="2" fill="#8aa0bd">1 STARS  ·  0 PRS  ·  0 ISSUES  ·  2 REPOS</text>
 <rect class="c" style="animation-delay:0.5s" x="48.0" y="206.0" width="14" height="14" rx="3.5" fill="#ffffff" fill-opacity="0.07"/>
 <rect class="c" style="animation-delay:0.5s" x="48.0" y="223.5" width="14" height="14" rx="3.5" fill="#ffffff" fill-opacity="0.07"/>
 <rect class="c" style="animation-delay:0.5s" x="48.0" y="241.0" width="14" height="14" rx="3.5" fill="#ffffff" fill-opacity="0.07"/>
@@ -390,7 +390,8 @@
 <rect class="c" style="animation-delay:1.775s" x="940.5" y="311.0" width="14" height="14" rx="3.5" fill="#27d8ff" fill-opacity="0.28"/>
 <rect class="c" style="animation-delay:1.8s" x="958.0" y="206.0" width="14" height="14" rx="3.5" fill="#ffffff" fill-opacity="0.07"/>
 <rect class="c" style="animation-delay:1.8s" x="958.0" y="223.5" width="14" height="14" rx="3.5" fill="#27d8ff" fill-opacity="0.28"/>
-<rect class="c" style="animation-delay:1.8s" x="958.0" y="241.0" width="14" height="14" rx="3.5" fill="#27d8ff" fill-opacity="0.28"/>
+<rect class="c" style="animation-delay:1.8s" x="958.0" y="241.0" width="14" height="14" rx="3.5" fill="#27d8ff" fill-opacity="0.52"/>
+<rect class="c" style="animation-delay:1.8s" x="958.0" y="258.5" width="14" height="14" rx="3.5" fill="#ffffff" fill-opacity="0.07"/>
 <text class="m" x="738" y="343.5" font-size="11" fill="#8aa0bd">LESS</text>
 <rect x="778" y="334.5" width="12" height="12" rx="3" fill="#ffffff" fill-opacity="0.07"/>
 <rect x="798" y="334.5" width="12" height="12" rx="3" fill="#27d8ff" fill-opacity="0.28"/>
@@ -398,5 +399,5 @@
 <rect x="838" y="334.5" width="12" height="12" rx="3" fill="#27d8ff" fill-opacity="0.8"/>
 <rect x="858" y="334.5" width="12" height="12" rx="3" fill="#d6f8ff" fill-opacity="1"/>
 <text class="m" x="886" y="343.5" font-size="11" fill="#8aa0bd">MORE</text>
-<text class="m" x="46" y="343.5" font-size="11" fill="#8aa0bd">@MIGHTOVERMETA  ·  UPDATED 22 DEC 2026</text>
+<text class="m" x="46" y="343.5" font-size="11" fill="#8aa0bd">@MIGHTOVERMETA  ·  UPDATED 23 DEC 2026</text>
 </g><rect x=".5" y=".5" width="999" height="371" rx="16" fill="none" stroke="#12263f"/></svg>
